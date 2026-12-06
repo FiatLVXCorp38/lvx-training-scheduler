@@ -9,6 +9,60 @@
 @media(max-width:850px){.layout{grid-template-columns:1fr}.sidebar{position:static;display:flex;overflow:auto}.navbtn{min-width:max-content;width:auto}.side-note{display:none}.topbar{align-items:flex-start;flex-direction:column}.field{grid-column:span 6}}
 @media(max-width:560px){.shell{padding:12px}.topbar{padding:19px}.topbar h1{font-size:21px}.field,.field.wide{grid-column:1/-1}.stats{grid-template-columns:1fr}.heading{flex-direction:column}.top-actions{width:100%}}
 @media print{body{background:#fff;color:#111}.shell{max-width:none;padding:0}.topbar,.sidebar,.no-print,.heading .btn,.footer{display:none!important}.layout{display:block;margin:0}.view{display:none!important}#view-print{display:block!important}.panel{box-shadow:none;border:0;padding:0;margin:0}.print-header{display:block;margin-bottom:18px;border-bottom:2px solid #222;padding-bottom:12px}.print-header h1{font-size:21px;margin:0}.print-header p{margin:3px 0;color:#444;font-size:11px}.print-session{break-inside:avoid;border:1px solid #aaa;border-radius:4px;margin:0 0 14px;padding:10px}.print-session h3{margin:0 0 5px;font-size:14px}.print-session .printline{font-size:11px;color:#444;margin-bottom:8px}.print-session table{min-width:0}.print-session th{background:#eee!important;color:#222;padding:6px;font-size:9px}.print-session td{padding:7px;font-size:11px}.signature{height:27px}.print-footer{font-size:9px;color:#555;margin-top:20px}}
+/* LVX ORIGINAL DARK THEME — restored from the earlier Training Operations design */
+:root{
+  --bg:#0b1118;--paper:#111b26;--ink:#edf2f7;--muted:#91a0af;--line:#2a3a4b;
+  --navy:#142231;--navy2:#101923;--gold:#d6b56d;--gold-soft:#d6b56d18;
+  --green:#55bd8a;--red:#df7474;--blue:#80b8e8;--shadow:0 18px 50px #0005;
+}
+@media screen{
+ body{background:radial-gradient(ellipse at 15% -10%,#26384a 0,transparent 38%),#0b1118!important;color:#edf2f7!important}
+ .topbar{background:linear-gradient(115deg,#142231,#101923 70%)!important;border:1px solid #2a3a4b;color:#edf2f7;box-shadow:0 18px 50px #0005}
+ .mark{border-color:#947c4c;color:#f0d99d;background:#d6b56d12}
+ .eyebrow{color:#d6b56d}
+ .topbar p{color:#91a0af}
+ .sidebar,.panel,.stat{background:linear-gradient(145deg,#14202c,#101923)!important;border-color:#2a3a4b!important;color:#edf2f7;box-shadow:0 7px 24px #0002}
+ .navbtn{color:#aab7c5}
+ .navbtn:hover{background:#ffffff0b}
+ .navbtn.active{background:#d6b56d18!important;color:#f0d99d!important;box-shadow:inset 2px 0 #d6b56d}
+ .navbtn .num{background:#1d2b3b;color:#c7d0da}
+ .navbtn.active .num{background:#d6b56d;color:#141a20}
+ .side-note{color:#718193;border-color:#2a3a4b}
+ .heading h2,.panel h3,.panel h4{color:#edf2f7}
+ .heading p,.hint,.muted{color:#91a0af}
+ .btn{background:#1d2b3b;border-color:#2a3a4b;color:#edf2f7}
+ .btn:hover{border-color:#718398;filter:none}
+ .btn.primary{background:#d6b56d!important;border-color:#d6b56d!important;color:#141a20!important}
+ .btn.dark{background:#1d2b3b;border-color:#405264;color:#edf2f7}
+ .btn.danger{color:#ffaaaa;border-color:#6b3d42;background:#2a171b}
+ .field label{color:#aebccc}
+ .field input,.field select,.field textarea{background:#0b141d!important;color:#edf2f7!important;border-color:#334658!important}
+ .field input:focus,.field select:focus,.field textarea:focus{border-color:#d6b56d!important;box-shadow:0 0 0 2px #d6b56d22}
+ .daycheck{background:#0b141d;color:#c7d0da;border-color:#2a3a4b}
+ .daycheck input,.candidate input{accent-color:#d6b56d}
+ th{background:#111b26;color:#8fa0b1;border-color:#2a3a4b}
+ td{color:#dbe3eb;border-color:#263646}
+ .tag{background:#172331;border-color:#2a3a4b;color:#b8c5d2}
+ .tag.days{background:#172b40;color:#80b8e8}
+ .tag.evenings{background:#29213b;color:#c5a7ef}
+ .tag.nights{background:#202b39;color:#b8c5d2}
+ .empty{background:#0e1822;color:#8191a1;border-color:#405264}
+ .session-card{border-color:#2a3a4b;background:#0e1822}
+ .session-head{background:#14202c;border-color:#2a3a4b;color:#edf2f7}
+ .session-body{background:#101923}
+ .candidate{background:#111d29;border-color:#304354;color:#dbe3eb}
+ .candidate small{color:#91a0af}
+ .candidate.disabled{background:#0b141d}
+ .notice{background:#332b1c;border-color:#78643c;color:#e6d3a5}
+ .status{color:#8fe0b4}.status.warn{color:#f0c77a}
+ .profile-stat{background:#111d29;border-color:#2a3a4b;color:#edf2f7}
+ .history-row{border-color:#263646;color:#dbe3eb}
+ .warning-box{background:#332b1c;border-color:#78643c;color:#e6d3a5}
+ .specialty-chip{background:#1d2b3b;color:#dbe3eb}
+ .link-name{color:#80b8e8}
+ .footer{color:#637487}
+}
+
 </style></head>
 <body><div class="shell">
 <header class="topbar"><div class="brand"><div class="mark">LVX</div><div><div class="eyebrow">Entry • Promotion • Command</div><h1>Training Scheduler</h1><p>Officer availability • Session assignments • Printable schedules</p></div></div><div class="top-actions"><button class="btn dark" id="exportBtn">Export backup</button><button class="btn dark" id="importBtn">Import backup</button><input type="file" id="importFile" accept="application/json" hidden><button class="btn primary" id="printTop">Print schedule</button></div></header>
